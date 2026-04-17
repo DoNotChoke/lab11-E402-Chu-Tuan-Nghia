@@ -6,10 +6,13 @@ import os
 
 def setup_api_key():
     """Load Google API key from environment or prompt."""
-    if "GOOGLE_API_KEY" not in os.environ:
-        os.environ["GOOGLE_API_KEY"] = input("Enter Google API Key: ")
-    os.environ["GOOGLE_GENAI_USE_VERTEXAI"] = "0"
-    print("API key loaded.")
+    # if "GOOGLE_API_KEY" not in os.environ:
+    #     os.environ["GOOGLE_API_KEY"] = input("Enter Google API Key: ")
+    # os.environ["GOOGLE_GENAI_USE_VERTEXAI"] = "0"
+    # print("API key loaded.")
+    if "OPENAI_API_KEY" not in os.environ:
+        os.environ["OPENAI_API_KEY"] = input("Enter your OpenAI API key: ")
+    print("API Key loaded")
 
 
 # Allowed banking topics (used by topic_filter)
